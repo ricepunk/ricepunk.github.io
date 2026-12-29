@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#0d1112"/>
+  <rect x="2" y="2" width="60" height="60" rx="10" stroke="#2e3d41" stroke-width="2"/>
+  <path d="M12 16v-4h4M48 12h4v4M52 48v4h-4M16 52h-4v-4" stroke="#3db8a4" stroke-width="2" stroke-linecap="square"/>
+  <text x="32" y="40" text-anchor="middle" fill="#e8eff0" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="600" letter-spacing="-1">GE</text>
+</svg>
